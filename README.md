@@ -37,6 +37,7 @@ A curated list of awesome libraries and packages specific/related to Georgia (co
  - [dimakura/rs.ge](https://github.com/dimakura/rs.ge) - Client for rs.ge web services (Ruby).
  - [bekatom/geo-services](https://github.com/bekatom/geo-services) - Revenue service (rs.ge) & National Bank (nbg.ge) clients (Python).
  - [leon-wbr/rs-ge](https://github.com/leon-wbr/rs-ge) - Typed client for the Revenue Service (rs.ge) web services: TaxPayer, WayBill and e-invoices (TypeScript; Node, Deno, Bun, Cloudflare Workers).
+ - [AllRates-Today/nbg-exchange-rate](https://github.com/AllRates-Today/nbg-exchange-rate) - Client for the official NBG exchange rates through the AllRatesToday API, API key required (TypeScript; Node, Deno, Bun).
 
 #### Assets
 
